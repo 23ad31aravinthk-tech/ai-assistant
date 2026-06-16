@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
+sentence-transformers
+torch
+torchvision
+pypdf
+python-dotenv
+google-generativeai
+tabulate
